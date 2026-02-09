@@ -1,0 +1,6 @@
+{
+  "show_edit_predictions": false,
+  "show_completion_documentation": true,
+  "show_completions_on_input": true,
+  "disable_ai": true,
+}
